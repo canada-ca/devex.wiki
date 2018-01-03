@@ -1,9 +1,9 @@
 Draft |  provisoire 
 
-(Rate of pay x Level of effort)+HST = Payment  
+(Rate of pay x Level of effort) + HST = Payment  
 
 
-**Suggested rate of pay: ** $100 per hour 
+**Suggested rate of pay:** $100 per hour 
 
 **Level of effort: ** 
 * Estimate the number of hours based on:
@@ -18,5 +18,16 @@ Notes:
 2. This is a recommendation only.  Specialized skillsets may require a higher hourly rate.
 _____
 
+(Taux de rémunération de base x Niveau d’effort) + HST = Paiement  
+
+
+**Taux de rémunération de base suggéré :** 100 $/heure 
+
+**Niveau d’effort  **
+* Le nombre d’heures est évalué selon :
+** votre expérience personnelle avec la plateforme ou la langue de programmation;
+** d’autres occasions similaires dans CarrefourProgGC et BCDevExchange.
+
+Si vous avez besoin d’aide, veuillez afficher votre question dans le répertoire de CarrefourProgGC ou nous écrire à consultation@pco-bcp.gc.ca.
 
 
